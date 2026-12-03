@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>買い物金額の計算</title>
+</head>
+<body>
+  <h1>買い物金額の計算</h1>
+  <ul id="itemResults"></ul>
+  <p id="totalResult"></p>
+  <p id="messageResult"></p>
+
+  <script>
+    // STEP 1：ノートの価格と個数を変数に入れる
+    let price = 120;
+    let count = 2;
+    console.log("ノートの価格：", price);
+    console.log("ノートの個数：", count);
+
+    // STEP 2：ノートの小計を計算する
+    let total = price * count;
+    console.log("ノートの小計：" + total + "円");
+
+    // STEP 3：ノートの小計を判定する
+    if (total >= 300) {
+      console.log("この商品はまとめ買い対象です");
+    } else {
+      console.log("この商品はまとめ買い対象ではありません");
+    }
+
+    // STEP 4：商品データを配列にまとめる
+    const products = [
+      { name: "ノート", price: 120, count: 2 },
+      { name: "ペン", price: 80, count: 3 },
+      { name: "ファイル", price: 150, count: 1 }
+    ];
+
+    console.log("商品データ：", products);
+
+    // STEP 5・6：商品ごとの小計と合計金額を計算する
+    let sum = 0;
+    const itemResults = document.getElementById("itemResults");
+
+    for (const product of products) {
+      const subtotal = product.price * product.count;
+
+      console.log(product.name + "の小計：" + subtotal + "円");
+
+      const item = document.createElement("li");
+      item.textContent =
+        product.name + "：" +
+        product.price + "円 × " +
+        product.count + "個 = " +
+        subtotal + "円";
+      itemResults.appendChild(item);
+
+      sum += subtotal;
+    }
+
+    console.log("合計金額：" + sum + "円");
+    document.getElementById("totalResult").textContent =
+      "合計金額：" + sum + "円";
+
+    // STEP 7：合計金額に応じてメッセージを表示する
+    let message;
+
+    if (sum >= 500) {
+      message = "まとめ買いありがとうございます！";
+    } else {
+      const difference = 500 - sum;
+      message = "あと" + difference + "円でまとめ買い特典です。";
+    }
+
+    console.log(message);
+    document.getElementById("messageResult").textContent = message;
+  </script>
+</body>
+</html>

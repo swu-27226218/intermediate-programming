@@ -1,0 +1,117 @@
+/* 基本のリセット */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f2f5f3;
+  color: #293b35;
+  font-family: "Yu Gothic", "Meiryo", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+.page-header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.label {
+  color: #4d806b;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+}
+
+#page-title {
+  margin: 8px 0 16px;
+  color: #245743;
+  font-size: 2.2rem;
+  line-height: 1.4;
+}
+
+.intro {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #245743;
+}
+
+.spot-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.spot-card {
+  padding: 22px;
+  border: 1px solid #d4e0d8;
+  border-radius: 14px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(34, 69, 52, 0.08);
+}
+
+.category {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background-color: #e4f1e9;
+  color: #32654d;
+  font-size: 0.85rem;
+}
+
+.spot-card h3 {
+  margin: 4px 0 8px;
+  color: #245743;
+  font-size: 1.35rem;
+}
+
+.spot-card h4 {
+  margin-bottom: 4px;
+}
+
+.spot-card ul {
+  padding-left: 1.4rem;
+  list-style-type: square;
+}
+
+.rating {
+  margin-bottom: 0;
+  color: #b36b1e;
+  font-weight: bold;
+}
+
+/* タブレットなど、幅が狭い画面では2列 */
+@media (max-width: 800px) {
+  .spot-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* スマートフォンでは1列 */
+@media (max-width: 520px) {
+  .container {
+    width: 92%;
+    padding: 30px 0;
+  }
+
+  #page-title {
+    font-size: 1.7rem;
+  }
+
+  .spot-grid {
+    grid-template-columns: 1fr;
+  }
+}

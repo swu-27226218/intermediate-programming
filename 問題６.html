@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大学祭案内</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous">
+</head>
+<body class="bg-light">
+
+  <nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">大学祭案内</a>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <header class="text-center bg-white p-4 mb-4 rounded shadow">
+      <h1 class="text-primary fw-bold">秋の大学祭へようこそ</h1>
+      <p class="mb-2">開催日：11月7日・8日</p>
+      <p class="mb-0">
+        音楽やグルメ、楽しい体験企画が盛りだくさんです。ぜひお越しください。
+      </p>
+    </header>
+
+    <section class="mb-4">
+      <h2 class="text-center mb-3">おすすめ企画</h2>
+
+      <div class="row row-cols-1 row-cols-md-3 g-3">
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="card-title">音楽ライブ</h3>
+              <p class="card-text">学生によるバンドやダンスのステージを楽しめます。</p>
+              <a href="#schedule" class="btn btn-primary">予定を見る</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="card-title">模擬店グルメ</h3>
+              <p class="card-text">焼きそばやスイーツなど、学生の模擬店が並びます。</p>
+              <a href="#schedule" class="btn btn-primary">予定を見る</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="card-title">体験ワークショップ</h3>
+              <p class="card-text">子どもから大人まで楽しめる体験企画を開催します。</p>
+              <a href="#schedule" class="btn btn-primary">予定を見る</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" class="mb-4">
+      <h2 class="text-center mb-3">当日のタイムテーブル</h2>
+
+      <div class="table-responsive bg-white rounded">
+        <table class="table table-striped table-bordered table-hover mb-0">
+          <thead class="table-dark">
+            <tr>
+              <th>時間</th>
+              <th>企画</th>
+              <th>場所</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>10:00</td>
+              <td>大学祭スタート</td>
+              <td>正門前</td>
+            </tr>
+            <tr>
+              <td>11:00</td>
+              <td>模擬店・ワークショップ</td>
+              <td>中庭・各教室</td>
+            </tr>
+            <tr>
+              <td>14:00</td>
+              <td>音楽ライブ</td>
+              <td>講堂</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bg-white p-4 mb-4 border rounded shadow-sm">
+      <h2 class="text-center mb-3">参加申し込み</h2>
+
+      <form>
+        <div class="mb-3">
+          <label for="name" class="form-label">氏名</label>
+          <input type="text" class="form-control" id="name" placeholder="氏名を入力">
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">メールアドレス</label>
+          <input type="email" class="form-control" id="email" placeholder="メールアドレスを入力">
+        </div>
+
+        <button type="submit" class="btn btn-success">申し込む</button>
+      </form>
+    </section>
+  </main>
+
+</body>
+</html>

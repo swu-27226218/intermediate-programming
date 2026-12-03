@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>大学祭 参加申込フォーム</title>
+</head>
+<body>
+  <h1>大学祭 参加申込フォーム</h1>
+
+  <form>
+    <p>
+      <label for="name">名前：</label>
+      <input type="text" id="name" name="name">
+    </p>
+
+    <p>学年：</p>
+    <label><input type="radio" name="grade" value="1年"> 1年</label>
+    <label><input type="radio" name="grade" value="2年"> 2年</label>
+    <label><input type="radio" name="grade" value="3年"> 3年</label>
+    <label><input type="radio" name="grade" value="4年"> 4年</label>
+
+    <p>参加したいイベント：</p>
+    <label><input type="checkbox" name="event" value="模擬店"> 模擬店</label>
+    <label><input type="checkbox" name="event" value="講演会"> 講演会</label>
+    <label><input type="checkbox" name="event" value="音楽ライブ"> 音楽ライブ</label>
+
+    <p>
+      <label for="message">ご意見・ご要望：</label><br>
+      <textarea id="message" name="message" rows="5" cols="40"></textarea>
+    </p>
+
+    <input type="submit" value="申し込む">
+  </form>
+</body>
+</html>
